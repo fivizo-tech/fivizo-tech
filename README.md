@@ -1,16 +1,17 @@
-## Hi there 👋
+# Fivizo Tech and Marketing
 
-<!--
-**fivizo-tech/fivizo-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Website design, development & SEO company based in Satdobato, Lalitpur, Nepal. Founded in 2025, team of 2-9 specialists.
 
-Here are some ideas to get you started:
+## Core services
+- Website Design & Development
+- Search Engine Optimization (SEO)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Also offering
+- IT Services
+- Digital Marketing
+- Custom Software Development
+- Mobile App Development
+- UI/UX Design
+
+Free tools: [SEO audit & project cost calculator](https://fivizo.com/tools)
+Contact: info@fivizo.com · +977-9700022494 · [fivizo.com](https://fivizo.com)
